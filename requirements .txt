@@ -4,3 +4,4 @@ seaborn
 matplotlib
 
 #pip install -r requirements.txt
+fonttools>=4.61.0 # not directly required, pinned by Snyk to avoid a vulnerability
